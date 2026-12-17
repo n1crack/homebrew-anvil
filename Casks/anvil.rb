@@ -1,6 +1,6 @@
 cask "anvil" do
-  version "0.5.2"
-  sha256 "c5b54b2eed19195f36a0ed295f4f2d37eccf72b3c95c53d79fe912ffeb04365a"
+  version "0.5.3"
+  sha256 "1458e2f27b80c3a2399ccc1aefe08b5c0038b2cbc39c73fbd8ad9860e77657cf"
 
   url "https://github.com/n1crack/anvil/releases/download/v#{version}/Anvil_#{version}_universal.dmg"
   name "Anvil"
