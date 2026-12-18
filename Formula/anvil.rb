@@ -1,8 +1,8 @@
 class Anvil < Formula
   desc "Local development environment for web projects"
   homepage "https://anvil.tr/"
-  url "https://github.com/n1crack/anvil/releases/download/v0.5.3/anvil-0.5.3-universal-apple-darwin.tar.gz"
-  sha256 "1ba96149e4682ec3bbf0813c11e9944bd6c2364af7b066600a3e2dd98c734eb0"
+  url "https://github.com/n1crack/anvil/releases/download/v0.5.4/anvil-0.5.4-universal-apple-darwin.tar.gz"
+  sha256 "26b6619b8b039303a082786b0279555f479b689f776a7ba8574c25b81841026b"
   license "GPL-3.0-only"
 
   depends_on macos: :monterey
